@@ -126,7 +126,7 @@ R클릭시 첫 화면으로 가면서 게임 재시작 가능
 
 NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 수 있음
 
-   `def drawNextPiece(piece):
+    `def drawNextPiece(piece):
     nextSurf = BASICFONT.render('Next: =========', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 170, 120)
