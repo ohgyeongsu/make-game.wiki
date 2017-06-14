@@ -339,4 +339,6 @@ P를 3번이상 클릭시 특정이벤트 발생
                                   webbrowser.open(url)
                                   terminate()`
 
+* P값이 입력받을 때마다 hole이라는 값을 계속해서 증가시키는데 그 값이 3이상이 되버리면 음악이 정지되면서 zzz에 저장된 효과음을 재생하고 위에 첫번째 사진에 해당되는 Img가 화면에 나타나면서 showTextScreen1을 통해서 text를 보여주는데 이때 showTextScreen과 다른 점은 1은 enter키를 제외하고는 아무키를 눌러도 반응하지 않게 설정되어 있습니다. 그래서 다시 enter키를 누르면 다음 사진인 위에서 두번째 사진 Img2가 나오고 똑같이 enter키를 제외하면 작동하지 않습니다. 다시 enter키를 입력받으면 위에 세번째 그림인 Img3가 나오는데 이 때 실행되는 showTextScreen2도 다른 showTextScreen과 다른데 이 때는 다른 효과음이 재생되는 것과 동시에 화면에 아무입력이 없는 시간이 seconds라는 변수가 1씩증가하다가 같아진다면 지정한 url을 브라우저에 띄우고 terminate()라는 종료함수로 게임을 종료시켜버립니다.
+
 
