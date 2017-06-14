@@ -24,7 +24,8 @@
         pygame.display.update()
         FPSCLOCK.tick()`
 
-*d
+* 입력한 text와 font, textcolor, shadowcolor에 따라서 지정해준 좌표위로 화면에 글씨를 색깔과 폰트에 맞게 보여줍니다. 또한 아무런 키의 입력이 없을때는 계속해서 화면만 업데이트하면서 아무런 작업을 실행하지 않습니다.
+
 ===============================================================
 ![](http://postfiles10.naver.net/MjAxNzA2MTRfMTU3/MDAxNDk3NDE2MjEwMTIw.EmY6agUnSGU_Zp-ZmFC3pNFEFph7RzPLBfwP8Je69KIg.oHAmTCFyRoMiLTHvev46wV2IJG3TZBTK0P5dLbNwrGUg.PNG.dhrudtn7187/noname02.png?type=w3)
 
@@ -38,6 +39,9 @@
     for x in range(BOARDWIDTH):
         for y in range(BOARDHEIGHT):
             drawBox(x, y, board[x][y])`
+
+* pygram.draw.rect로 사각형을 pygame.draw.line으로 선을 그릴 수 있는데 화면에 표시하고자 하는 좌표를 설정해 주면 지정한 테두리 색깔(BORDERCOLOR)과 굵기로 화면에 표시합니다.
+
 
 게임 시작시 저장한 노래 중 랜덤으로 재생
 
