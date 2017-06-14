@@ -6,7 +6,6 @@
 
 게임 시작화면을 생성하고 아무키나 클릭시 시작
 
-
     `def showTextScreen(text,font1, font2 ,textcolor,shadowcolor):
      
     titleSurf, titleRect = makeTextObjs(text, font1, shadowcolor)
@@ -26,6 +25,18 @@
         FPSCLOCK.tick()`
 
 ![](http://postfiles10.naver.net/MjAxNzA2MTRfMTU3/MDAxNDk3NDE2MjEwMTIw.EmY6agUnSGU_Zp-ZmFC3pNFEFph7RzPLBfwP8Je69KIg.oHAmTCFyRoMiLTHvev46wV2IJG3TZBTK0P5dLbNwrGUg.PNG.dhrudtn7187/noname02.png?type=w3)
+
+블럭을 손쉽게 쌓기 위해서 시간적인 도움이 되고자 화면에 라인을 표시
+
+`def drawBoard(board):
+    
+    pygame.draw.rect(DISPLAYSURF, BORDERCOLOR, (XMARGIN - 3, TOPMARGIN - 7, (BOARDWIDTH * BOXSIZE) + 8, (BOARDHEIGHT * BOXSIZE) + 8), 5)
+    for i in range(0,9):
+        pygame.draw.line(DISPLAYSURF, BORDERCOLOR, (153 + BOXSIZE * i, 66), (153 + BOXSIZE * i, 477), 3)
+
+    for x in range(BOARDWIDTH):
+        for y in range(BOARDHEIGHT):
+            drawBox(x, y, board[x][y])`
 
 게임 시작시 저장한 노래 중 랜덤으로 재생
 
@@ -108,37 +119,11 @@ Q클릭시 음소거 다시 클릭시 음소거 해제
                         play = 0
                         pygame.mixer.music.unpause()`
 
-P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
-
-                 `if (event.key == K_p):
-                    pygame.mixer.music.pause()
-                    showTextScreen('Paused', BIGFONT, BASICFONT, TEXTCOLOR, TEXTSHADOWCOLOR)
-                    if play == 0:
-                        pygame.mixer.music.unpause()
-                    lastFallTime = time.time()
-                    lastMoveDownTime = time.time()
-                    lastMoveSidewaysTime = time.time()`
-
 R클릭시 첫 화면으로 가면서 게임 재시작 가능
 
                  `if (event.key == K_r):
                     pygame.mixer.music.stop()
                     return main()`
-
-P를 3번이상 클릭시 특정이벤트 발생(차후설명)
-
-                  `hole += 1
-                    if hole >= 3:
-                        pygame.mixer.music.stop()
-                        zzz = pygame.mixer.Sound('smile.wav')
-                        zzz.play()
-                        DISPLAYSURF.blit(Img, [0, 0])
-                        showTextScreen1('Press a Enter',BIGFONT,RED,WHITE)
-                        DISPLAYSURF.blit(Img2, [0, 0])
-                        showTextScreen1('One More Press a Enter',MIDDLE,RED,WHITE)
-                        DISPLAYSURF.blit(Img3, [0, 0])
-                        showTextScreen2('Big Fish!!!',BIGFONT,RED,WHITE)
-`
 
 NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 수 있음
 
@@ -256,17 +241,20 @@ NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 
     useRect.topleft = (0, 50)
     DISPLAYSURF.blit(useSurf, useRect)`
 
-블럭을 손쉽게 쌓기 위해서 시간적인 도움이 되고자 화면에 라인을 표시
+![](http://postfiles8.naver.net/MjAxNzA2MTRfMzcg/MDAxNDk3NDE2MjEwNTE2.IQVehzpjG-K3Ar5E0f2UQHziWCq9shn2PT2BUCsIypsg.on3SRC7zAanVSGoA6lFIL03xVZj6N4C6bnYExWtVvF0g.PNG.dhrudtn7187/noname03.png?type=w3)
 
-`def drawBoard(board):
-    
-    pygame.draw.rect(DISPLAYSURF, BORDERCOLOR, (XMARGIN - 3, TOPMARGIN - 7, (BOARDWIDTH * BOXSIZE) + 8, (BOARDHEIGHT * BOXSIZE) + 8), 5)
-    for i in range(0,9):
-        pygame.draw.line(DISPLAYSURF, BORDERCOLOR, (153 + BOXSIZE * i, 66), (153 + BOXSIZE * i, 477), 3)
+P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
 
-    for x in range(BOARDWIDTH):
-        for y in range(BOARDHEIGHT):
-            drawBox(x, y, board[x][y])`
+                 `if (event.key == K_p):
+                    pygame.mixer.music.pause()
+                    showTextScreen('Paused', BIGFONT, BASICFONT, TEXTCOLOR, TEXTSHADOWCOLOR)
+                    if play == 0:
+                        pygame.mixer.music.unpause()
+                    lastFallTime = time.time()
+                    lastMoveDownTime = time.time()
+                    lastMoveSidewaysTime = time.time()`
+
+![](http://postfiles10.naver.net/MjAxNzA2MTRfNzYg/MDAxNDk3NDE5NDUwMTIz.tAx9Dh7WnwMfEpE0t2XNuhWQM6OA9nL38HEYGT_3MRwg.YYNuO5_ddAHksrFV40GdMXgRAMfJsxxTc3F0kTDQChYg.PNG.dhrudtn7187/noname04.png?type=w3)
 
 블럭이 충돌이 되서 움직이지 못하면 블럭색깔이 회색으로 변경
 
@@ -276,6 +264,16 @@ NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 
                 addToBoard(board, fallingPiece)
                 score += removeCompleteLines(board)`
 
-![](http://postfiles8.naver.net/MjAxNzA2MTRfMzcg/MDAxNDk3NDE2MjEwNTE2.IQVehzpjG-K3Ar5E0f2UQHziWCq9shn2PT2BUCsIypsg.on3SRC7zAanVSGoA6lFIL03xVZj6N4C6bnYExWtVvF0g.PNG.dhrudtn7187/noname03.png?type=w3)
+P를 3번이상 클릭시 특정이벤트 발생(차후설명)
 
-![](http://postfiles10.naver.net/MjAxNzA2MTRfNzYg/MDAxNDk3NDE5NDUwMTIz.tAx9Dh7WnwMfEpE0t2XNuhWQM6OA9nL38HEYGT_3MRwg.YYNuO5_ddAHksrFV40GdMXgRAMfJsxxTc3F0kTDQChYg.PNG.dhrudtn7187/noname04.png?type=w3)
+                  `hole += 1
+                    if hole >= 3:
+                        pygame.mixer.music.stop()
+                        zzz = pygame.mixer.Sound('smile.wav')
+                        zzz.play()
+                        DISPLAYSURF.blit(Img, [0, 0])
+                        showTextScreen1('Press a Enter',BIGFONT,RED,WHITE)
+                        DISPLAYSURF.blit(Img2, [0, 0])
+                        showTextScreen1('One More Press a Enter',MIDDLE,RED,WHITE)
+                        DISPLAYSURF.blit(Img3, [0, 0])
+                        showTextScreen2('Big Fish!!!',BIGFONT,RED,WHITE)`
