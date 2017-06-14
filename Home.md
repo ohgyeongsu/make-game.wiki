@@ -6,17 +6,15 @@
 
 * 게임 시작화면을 생성했고 아무키나 클릭시 시작 
   `def showTextScreen(text,font1, font2 ,textcolor,shadowcolor):
-    # 글씨 그림자 출력
+    글씨 그림자 출력
     titleSurf, titleRect = makeTextObjs(text, font1, shadowcolor)
     titleRect.center = (int(WINDOWWIDTH / 2), int(WINDOWHEIGHT / 2))
     DISPLAYSURF.blit(titleSurf, titleRect)
-
-    # 글씨 출력
+    글씨 출력
     titleSurf, titleRect = makeTextObjs(text, font1, textcolor)
     titleRect.center = (int(WINDOWWIDTH / 2) - 3, int(WINDOWHEIGHT / 2) - 3)
     DISPLAYSURF.blit(titleSurf, titleRect)
-
-    #"Press a key to play." 출력
+    "Press a key to play." 출력
     pressKeySurf, pressKeyRect = makeTextObjs('Press a key to play.', font2, textcolor)
     pressKeyRect.center = (int(WINDOWWIDTH / 2), int(WINDOWHEIGHT / 2) + 100)
     DISPLAYSURF.blit(pressKeySurf, pressKeyRect)
