@@ -6,6 +6,7 @@
 
 * 게임 시작화면을 생성했고 아무키나 클릭시 시작
 
+
     `def showTextScreen(text,font1, font2 ,textcolor,shadowcolor):
      
     titleSurf, titleRect = makeTextObjs(text, font1, shadowcolor)
