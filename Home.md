@@ -37,7 +37,7 @@
 
 스페이스바 클릭시 블럭이 한번에 바닥 또는 블럭에 충돌전까지 한번에 내려가면서 효과음 재생
 
-`elif (event.key == K_SPACE or event.key == 13):
+                  `elif (event.key == K_SPACE or event.key == 13):
                     Boo = pygame.mixer.Sound('Attack.wav')
                     Boo.play()
                     movingDown = False
@@ -50,7 +50,7 @@
 
 한 줄 가득 블럭이 쌓여서 그 줄이 지워질 때 효과음 재생
 
-`def removeCompleteLines(board):
+    `def removeCompleteLines(board):
     numLinesRemoved = 0
     y = BOARDHEIGHT - 1
     while y >= 0:
@@ -69,14 +69,14 @@
 
 SCORE가 높아지다보면 LEVEL이 높아지는데 LEVEL이 높아지면 블럭의 떨어지는 속도 증가
 
-`def calculateLevelAndFallFreq(score):
+    `def calculateLevelAndFallFreq(score):
     level = int(score / 10) + 1
     fallFreq = 0.40 - (level * 0.02)
     return level, fallFreq`
 
 SCORE가 특정 범위안에 들어가면 블럭의 내려오는 속도 증가 및 다른 노래 재생
 
-`if score > 0 and score > dummy * 7 :
+              `if score > 0 and score > dummy * 7 :
                     dummy += 1
                 if score > 5 * dummy and score < 7 * dummy:
                     if musicplay == 0 and play == 0:
@@ -87,9 +87,9 @@ SCORE가 특정 범위안에 들어가면 블럭의 내려오는 속도 증가 �
 
 숫자키 0과 -로 볼륨 조절가능
 
-`MUSICVOLUME = 0.5
- pygame.mixer.music.set_volume(MUSICVOLUME)
- elif (event.key == K_0):
+               `MUSICVOLUME = 0.5
+                pygame.mixer.music.set_volume(MUSICVOLUME)
+                elif (event.key == K_0):
                     if MUSICVOLUME < 0.5:
                         MUSICVOLUME += 0.1
                     pygame.mixer.music.set_volume(MUSICVOLUME)
@@ -100,7 +100,7 @@ SCORE가 특정 범위안에 들어가면 블럭의 내려오는 속도 증가 �
 
 Q클릭시 음소거 다시 클릭시 음소거 해제
 
-`elif (event.key == K_q):
+                 `elif (event.key == K_q):
                     if play == 0:
                         play = 1
                         pygame.mixer.music.pause()
@@ -110,7 +110,7 @@ Q클릭시 음소거 다시 클릭시 음소거 해제
 
 P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
 
-`if (event.key == K_p):
+                 `if (event.key == K_p):
                     pygame.mixer.music.pause()
                     showTextScreen('Paused', BIGFONT, BASICFONT, TEXTCOLOR, TEXTSHADOWCOLOR)
                     if play == 0:
@@ -121,13 +121,13 @@ P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
 
 R클릭시 첫 화면으로 가면서 게임 재시작 가능
 
-`if (event.key == K_r):
+                 `if (event.key == K_r):
                     pygame.mixer.music.stop()
                     return main()`
 
 P를 3번이상 클릭시 특정이벤트 발생(차후설명)
 
-`hole += 1
+                  `hole += 1
                     if hole >= 3:
                         pygame.mixer.music.stop()
                         zzz = pygame.mixer.Sound('smile.wav')
