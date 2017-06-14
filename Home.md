@@ -1,6 +1,8 @@
 # Project#2 2014038059 오경수
 
-## 상세설명
+## 알고리즘
+
+### 상세설명
 ===============================================================
 ![](http://postfiles16.naver.net/MjAxNzA2MTRfMjAz/MDAxNDk3NDE2MjA5ODA4.44xyEaiCS2EUz0If9sUHTU65L9kseIsmerxWyd7k4Kwg.cnRzF2crGaR5owsSPl9CnGxUh4VyjgCg-XNOx4AkGIEg.PNG.dhrudtn7187/noname01.png?type=w3)
 
