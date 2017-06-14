@@ -29,7 +29,7 @@
 
 게임 시작시 저장한 노래 중 랜덤으로 재생
 
-`if random.randint(0, 1) == 0:
+        `if random.randint(0, 1) == 0:
             pygame.mixer.music.load('Time Trials.mp3')
         else:
             pygame.mixer.music.load('SURV1V3.mp3')
