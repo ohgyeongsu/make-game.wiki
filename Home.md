@@ -144,7 +144,8 @@ R클릭시 첫 화면으로 가면서 게임 재시작 가능
                  `if (event.key == K_r):
                     pygame.mixer.music.stop()
                     return main()`
-R의 키값을 받게 되면 음악을 멈추면서 main()함수를 불러오게 해서 처음 게임이 시작할려고 하는 화면으로 돌아가서 재시작을 할 수 있습니다.
+
+* R의 키값을 받게 되면 음악을 멈추면서 main()함수를 불러오게 해서 처음 게임이 시작할려고 하는 화면으로 돌아가서 재시작을 할 수 있습니다.
 
 NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 수 있음
 
@@ -261,6 +262,8 @@ NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 
     useRect.topleft = (0, 50)
     DISPLAYSURF.blit(useSurf, useRect)`
 
+* 맨위에 선언된 datetime.datetime.now()를 통해서 현재시간을 출력했고 Surf에는 화면에 표시하고자 하는 text와 textcolor을 설정하고 True값을 주면서 화면에 계속해서 보이게 해줍니다. Rect에는 이 text가 어느 좌표에 표시하는지 알려주는 값입니다. 그리고 이 값을 화면을 가리키는 DISPLAYSURF에 blit명령어를 통해서 Surf와 Rect값을 주면 화면에 표시가 됩니다.
+
 ===============================================================
 
 ![](http://postfiles8.naver.net/MjAxNzA2MTRfMzcg/MDAxNDk3NDE2MjEwNTE2.IQVehzpjG-K3Ar5E0f2UQHziWCq9shn2PT2BUCsIypsg.on3SRC7zAanVSGoA6lFIL03xVZj6N4C6bnYExWtVvF0g.PNG.dhrudtn7187/noname03.png?type=w3)
@@ -276,6 +279,8 @@ P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
                     lastMoveDownTime = time.time()
                     lastMoveSidewaysTime = time.time()`
 
+* P의 키값을 받으면 음악도 멈추고 showTextScreen으로 Paused라는 text를 뛰우며 아무키나 클릭이 되기 전까지는 화면이 정지되어 있다가 아무키라도 눌리면 정지가 풀리는데 이 때 정지될 때의 시간과 현재의 시간이 다르므로 사간을 재설정을 해줍니다.
+
 ===============================================================
 
 ![](http://postfiles10.naver.net/MjAxNzA2MTRfNzYg/MDAxNDk3NDE5NDUwMTIz.tAx9Dh7WnwMfEpE0t2XNuhWQM6OA9nL38HEYGT_3MRwg.YYNuO5_ddAHksrFV40GdMXgRAMfJsxxTc3F0kTDQChYg.PNG.dhrudtn7187/noname04.png?type=w3)
@@ -287,6 +292,8 @@ P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
                 fallingPiece['color'] = 7
                 addToBoard(board, fallingPiece)
                 score += removeCompleteLines(board)`
+
+* isValidPosition을 통해서 충돌검사를 하는데 충돌이 된다면 충돌된 떨어지는 블럭 fallingPiece의 color값을 회색으로 변경합니다.
 
 ===============================================================
 
@@ -311,3 +318,23 @@ P를 3번이상 클릭시 특정이벤트 발생
                         showTextScreen1('One More Press a Enter',MIDDLE,RED,WHITE)
                         DISPLAYSURF.blit(Img3, [0, 0])
                         showTextScreen2('Big Fish!!!',BIGFONT,RED,WHITE)`
+
+showtextScreen과 1의 차이점
+                        `while checkForKeyPress() != 13:
+                             pygame.display.update()
+                             FPSCLOCK.tick()`
+
+showtextScreen2와 다른 showTextScreen과의 차이점
+                        `fff =  pygame.mixer.Sound('fish.wav')
+                         fff.play()
+                         seconds = 0
+                         while checkForKeyPress() == None:
+                                seconds += 1
+                                pygame.display.update()
+                                FPSCLOCK.tick()
+                                if seconds == 200:
+                                  url = 'www.kangtaegong.com'
+                                  webbrowser.open(url)
+                                  terminate()`
+
+
