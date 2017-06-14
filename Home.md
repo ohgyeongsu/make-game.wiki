@@ -51,6 +51,9 @@
             pygame.mixer.music.load('SURV1V3.mp3')
         pygame.mixer.music.play(-1, 0.0)`
 
+* 숫자의 범위를 주고 랜덤으로 하나를 생성하라고 했을 때 어떤 숫자가 나오냐에 따라서 실행하는 노래를 숫자마다 지정해서 실행한다.
+
+
 스페이스바 클릭시 블럭이 한번에 바닥 또는 블럭에 충돌전까지 한번에 내려가면서 효과음 재생
 
                   `elif (event.key == K_SPACE or event.key == 13):
@@ -63,6 +66,8 @@
                         if not isValidPosition(board, fallingPiece, adjY=i):
                             break
                     fallingPiece['y'] += i – 1`
+
+* 스페이스바 또는 엔터가 키입력을 받으면 효과음이 재생되도록 했으며 for문을 통해서 스페이스를 입력받았을 때 그 y좌표에서 충돌이 되는 좌표까지를 검사해서 충돌되는 좌표를 만나면 그 좌표로 블럭을 이동시켜서 한번에 내릴 수 있습니다.
 
 한 줄 가득 블럭이 쌓여서 그 줄이 지워질 때 효과음 재생
 
@@ -83,12 +88,16 @@
             y -= 1
     return numLinesRemoved`
 
+* isCompleteLines이라는 함수를 통해서 한줄에 블럭이 꽉차있는지 바닥부터 올라가면서 검사하는데 True이면 해당하는 줄의 블럭을 모두 BLANK로 만들고 numLinesRemoved라는 변수에 1을 더한다음에 pop에 저장되어있는 효과음을 실행하면서 numLinesRemoved를 린터해줍니다.
+
 SCORE가 높아지다보면 LEVEL이 높아지는데 LEVEL이 높아지면 블럭의 떨어지는 속도 증가
 
     `def calculateLevelAndFallFreq(score):
     level = int(score / 10) + 1
     fallFreq = 0.40 - (level * 0.02)
     return level, fallFreq`
+
+* fallFreq를 속도로 지정해서 score가 어느 정도 올라갈때 level이 상승하고 그 상승된 level 값을 바탕으로 fallFreq값이 정해지는 level값이 커질 수록 fallFreq값이 작아지므로 블럭이 떨어지는 속도가 점점 빨라진다.
 
 SCORE가 특정 범위안에 들어가면 블럭의 내려오는 속도 증가 및 다른 노래 재생
 
@@ -100,6 +109,8 @@ SCORE가 특정 범위안에 들어가면 블럭의 내려오는 속도 증가 �
                         pygame.mixer.music.play(-1, 0.0)
                         musicplay += 1
                     level, fallFreq = calculateLevelAndFallFreq2(score)`
+
+* score가 어느 점수 범위 내에 들어오면 원래 재생되고 있던 음악은 정지되고 다른 빠른 음악이 재생이 되며 어느 점수초과가 될때가지 블럭이 내려오는 속도가 빠른 상태로 유지됩니다.
 
 숫자키 0과 -로 볼륨 조절가능
 
@@ -114,6 +125,8 @@ SCORE가 특정 범위안에 들어가면 블럭의 내려오는 속도 증가 �
                         MUSICVOLUME -= 0.1
                     pygame.mixer.music.set_volume(MUSICVOLUME)`
 
+* 숫자 0을 입력 받으면 volume의 값이 감소하게 -키를 입력 받으면 volume의 값이 증가하게 됩니다.
+
 Q클릭시 음소거 다시 클릭시 음소거 해제
 
                  `elif (event.key == K_q):
@@ -124,11 +137,14 @@ Q클릭시 음소거 다시 클릭시 음소거 해제
                         play = 0
                         pygame.mixer.music.unpause()`
 
+* Q의 키값을 받게 되면 play라는 변수를 통해서 지금 재생하고 있으면 play값은 0이고 그 때 Q값을 받으면 play값을 1로 바뀌면서 음악을 일시정지하고 반대로 일시중지 상태에서 Q값을 받으면 play값이 0로 바뀌면서 일시정지되어있던 음악이 다시 재생됩니다.
+
 R클릭시 첫 화면으로 가면서 게임 재시작 가능
 
                  `if (event.key == K_r):
                     pygame.mixer.music.stop()
                     return main()`
+R의 키값을 받게 되면 음악을 멈추면서 main()함수를 불러오게 해서 처음 게임이 시작할려고 하는 화면으로 돌아가서 재시작을 할 수 있습니다.
 
 NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 수 있음
 
