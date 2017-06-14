@@ -28,8 +28,7 @@
 
 블럭을 손쉽게 쌓기 위해서 시간적인 도움이 되고자 화면에 라인을 표시
 
-`def drawBoard(board):
-    
+  `def drawBoard(board): 
     pygame.draw.rect(DISPLAYSURF, BORDERCOLOR, (XMARGIN - 3, TOPMARGIN - 7, (BOARDWIDTH * BOXSIZE) + 8, (BOARDHEIGHT * BOXSIZE) + 8), 5)
     for i in range(0,9):
         pygame.draw.line(DISPLAYSURF, BORDERCOLOR, (153 + BOXSIZE * i, 66), (153 + BOXSIZE * i, 477), 3)
@@ -127,7 +126,7 @@ R클릭시 첫 화면으로 가면서 게임 재시작 가능
 
 NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 수 있음
 
-  `def drawNextPiece(piece):
+   `def drawNextPiece(piece):
     nextSurf = BASICFONT.render('Next: =========', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 170, 120)
@@ -167,7 +166,6 @@ NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 120, 225)
     DISPLAYSURF.blit(nextSurf, nextRect)
-
     drawPiece(piece, pixelx=WINDOWWIDTH-114, pixely=130)`
 
 위에 기술한 버튼 클릭시의 기능들을 게임화면에 표시 , 게임화면에 현재시간표시
