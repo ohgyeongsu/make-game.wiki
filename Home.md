@@ -319,12 +319,14 @@ P를 3번이상 클릭시 특정이벤트 발생
                         DISPLAYSURF.blit(Img3, [0, 0])
                         showTextScreen2('Big Fish!!!',BIGFONT,RED,WHITE)`
 
-showtextScreen과 1의 차이점
+                        * showtextScreen과 1의 차이점
+
                         `while checkForKeyPress() != 13:
                              pygame.display.update()
                              FPSCLOCK.tick()`
 
-showtextScreen2와 다른 showTextScreen과의 차이점
+                        * showtextScreen2와 다른 showTextScreen과의 차이점
+
                         `fff =  pygame.mixer.Sound('fish.wav')
                          fff.play()
                          seconds = 0
