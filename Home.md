@@ -264,6 +264,14 @@ P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
 
 P를 3번이상 클릭시 특정이벤트 발생(차후설명)
 
+![](http://postfiles9.naver.net/MjAxNzA2MTRfMTAz/MDAxNDk3NDIwMDgwMTc5.hACSLg0-3b57JXgcjCA0762ae3khucYN1dUtPymo4TAg.ZLFL2JsYKrNHIMB-8rBwWUhigJXCoRDbc3JHXMbXQ_cg.PNG.dhrudtn7187/noname05.png?type=w3)
+
+![](http://postfiles13.naver.net/MjAxNzA2MTRfMjE1/MDAxNDk3NDIwMDgxNTYz.G7uiTfll1_pwH5rCOd5Xv9sQdZm9MbQJJbAQXgOGbQsg.Dr8b742JgpJ1YYLWikQf_kCmKl_Qhv5Gjr9pZruBYB0g.PNG.dhrudtn7187/noname06.png?type=w3)
+
+![](http://postfiles6.naver.net/MjAxNzA2MTRfMTgg/MDAxNDk3NDIwMDgyMTgx.ohYB_9Jsk-F-oy_Htdgnblx6Aze8W_fU8BQKtve6mxMg.odgPMW5a_HqbazWiT6iXcOPwQCcQYmRYDvj5gVFXQMcg.PNG.dhrudtn7187/noname07.png?type=w3)
+
+![](http://postfiles10.naver.net/MjAxNzA2MTRfNjEg/MDAxNDk3NDIwMDgyNTY1.YNpcnq5aiQGqsymIrYqMOopBOU3K9VH3IbkP9tiI2zQg.nzNbBElSaR77uLZXWlOrUP7-p_ZNddJbbM9t6lY4yLsg.PNG.dhrudtn7187/noname08.png?type=w3)
+
                   `hole += 1
                     if hole >= 3:
                         pygame.mixer.music.stop()
