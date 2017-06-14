@@ -4,7 +4,7 @@
 
 ![](http://postfiles16.naver.net/MjAxNzA2MTRfMjAz/MDAxNDk3NDE2MjA5ODA4.44xyEaiCS2EUz0If9sUHTU65L9kseIsmerxWyd7k4Kwg.cnRzF2crGaR5owsSPl9CnGxUh4VyjgCg-XNOx4AkGIEg.PNG.dhrudtn7187/noname01.png?type=w3)
 
-* 게임 시작화면을 생성했고 아무키나 클릭시 시작
+게임 시작화면을 생성했고 아무키나 클릭시 시작
 
 
     `def showTextScreen(text,font1, font2 ,textcolor,shadowcolor):
