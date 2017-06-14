@@ -266,7 +266,7 @@ P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
                 addToBoard(board, fallingPiece)
                 score += removeCompleteLines(board)`
 
-===========================================================================
+===============================================================
 
 ![](http://postfiles9.naver.net/MjAxNzA2MTRfMTAz/MDAxNDk3NDIwMDgwMTc5.hACSLg0-3b57JXgcjCA0762ae3khucYN1dUtPymo4TAg.ZLFL2JsYKrNHIMB-8rBwWUhigJXCoRDbc3JHXMbXQ_cg.PNG.dhrudtn7187/noname05.png?type=w3)
 
