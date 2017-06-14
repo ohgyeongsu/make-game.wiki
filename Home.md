@@ -1,7 +1,7 @@
 # Project#2 2014038059 오경수
 
 ## 상세설명
-
+===========================================================================
 ![](http://postfiles16.naver.net/MjAxNzA2MTRfMjAz/MDAxNDk3NDE2MjA5ODA4.44xyEaiCS2EUz0If9sUHTU65L9kseIsmerxWyd7k4Kwg.cnRzF2crGaR5owsSPl9CnGxUh4VyjgCg-XNOx4AkGIEg.PNG.dhrudtn7187/noname01.png?type=w3)
 
 게임 시작화면을 생성하고 아무키나 클릭시 시작
@@ -23,7 +23,7 @@
     while checkForKeyPress() == None:
         pygame.display.update()
         FPSCLOCK.tick()`
-
+===========================================================================
 ![](http://postfiles10.naver.net/MjAxNzA2MTRfMTU3/MDAxNDk3NDE2MjEwMTIw.EmY6agUnSGU_Zp-ZmFC3pNFEFph7RzPLBfwP8Je69KIg.oHAmTCFyRoMiLTHvev46wV2IJG3TZBTK0P5dLbNwrGUg.PNG.dhrudtn7187/noname02.png?type=w3)
 
 블럭을 손쉽게 쌓기 위해서 시간적인 도움이 되고자 화면에 라인을 표시
@@ -239,6 +239,8 @@ NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 
     useRect.topleft = (0, 50)
     DISPLAYSURF.blit(useSurf, useRect)`
 
+===========================================================================
+
 ![](http://postfiles8.naver.net/MjAxNzA2MTRfMzcg/MDAxNDk3NDE2MjEwNTE2.IQVehzpjG-K3Ar5E0f2UQHziWCq9shn2PT2BUCsIypsg.on3SRC7zAanVSGoA6lFIL03xVZj6N4C6bnYExWtVvF0g.PNG.dhrudtn7187/noname03.png?type=w3)
 
 P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
@@ -252,6 +254,8 @@ P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
                     lastMoveDownTime = time.time()
                     lastMoveSidewaysTime = time.time()`
 
+===========================================================================
+
 ![](http://postfiles10.naver.net/MjAxNzA2MTRfNzYg/MDAxNDk3NDE5NDUwMTIz.tAx9Dh7WnwMfEpE0t2XNuhWQM6OA9nL38HEYGT_3MRwg.YYNuO5_ddAHksrFV40GdMXgRAMfJsxxTc3F0kTDQChYg.PNG.dhrudtn7187/noname04.png?type=w3)
 
 블럭이 충돌이 되서 움직이지 못하면 블럭색깔이 회색으로 변경
@@ -262,7 +266,7 @@ P클릭시 게임 일시정지 아무키나 클릭시 게임 시작
                 addToBoard(board, fallingPiece)
                 score += removeCompleteLines(board)`
 
-P를 3번이상 클릭시 특정이벤트 발생(차후설명)
+===========================================================================
 
 ![](http://postfiles9.naver.net/MjAxNzA2MTRfMTAz/MDAxNDk3NDIwMDgwMTc5.hACSLg0-3b57JXgcjCA0762ae3khucYN1dUtPymo4TAg.ZLFL2JsYKrNHIMB-8rBwWUhigJXCoRDbc3JHXMbXQ_cg.PNG.dhrudtn7187/noname05.png?type=w3)
 
@@ -271,6 +275,8 @@ P를 3번이상 클릭시 특정이벤트 발생(차후설명)
 ![](http://postfiles6.naver.net/MjAxNzA2MTRfMTgg/MDAxNDk3NDIwMDgyMTgx.ohYB_9Jsk-F-oy_Htdgnblx6Aze8W_fU8BQKtve6mxMg.odgPMW5a_HqbazWiT6iXcOPwQCcQYmRYDvj5gVFXQMcg.PNG.dhrudtn7187/noname07.png?type=w3)
 
 ![](http://postfiles10.naver.net/MjAxNzA2MTRfNjEg/MDAxNDk3NDIwMDgyNTY1.YNpcnq5aiQGqsymIrYqMOopBOU3K9VH3IbkP9tiI2zQg.nzNbBElSaR77uLZXWlOrUP7-p_ZNddJbbM9t6lY4yLsg.PNG.dhrudtn7187/noname08.png?type=w3)
+
+P를 3번이상 클릭시 특정이벤트 발생
 
                   `hole += 1
                     if hole >= 3:
