@@ -147,34 +147,42 @@ NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 170, 120)
     DISPLAYSURF.blit(nextSurf, nextRect)
+
     nextSurf = BASICFONT.render('|                  |', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 120, 135)
     DISPLAYSURF.blit(nextSurf, nextRect)
+
     nextSurf = BASICFONT.render('|                  |', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 120, 150)
     DISPLAYSURF.blit(nextSurf, nextRect)
+
     nextSurf = BASICFONT.render('|                  |', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 120, 165)
     DISPLAYSURF.blit(nextSurf, nextRect)
+
     nextSurf = BASICFONT.render('|                  |', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 120, 180)
     DISPLAYSURF.blit(nextSurf, nextRect)
+
     nextSurf = BASICFONT.render('|                  |', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 120, 195)
     DISPLAYSURF.blit(nextSurf, nextRect)
+
     nextSurf = BASICFONT.render('|                  |', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 120, 210)
     DISPLAYSURF.blit(nextSurf, nextRect)
+
     nextSurf = BASICFONT.render('=========', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 120, 225)
     DISPLAYSURF.blit(nextSurf, nextRect)
+
     drawPiece(piece, pixelx=WINDOWWIDTH-114, pixely=130)`
 
 위에 기술한 버튼 클릭시의 기능들을 게임화면에 표시 , 게임화면에 현재시간표시
@@ -202,38 +210,47 @@ NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 
     useRect = useSurf.get_rect()
     useRect.topleft = (WINDOWWIDTH - 195, 300)
     DISPLAYSURF.blit(useSurf, useRect)
+
     useSurf = BASICFONT.render('<      >    : Left / Right', True, TEXTCOLOR)
     useRect = useSurf.get_rect()
     useRect.topleft = (WINDOWWIDTH - 195, 325)
     DISPLAYSURF.blit(useSurf, useRect)
+
     useSurf = BASICFONT.render('    V        : Slow down', True, TEXTCOLOR)
     useRect = useSurf.get_rect()
     useRect.topleft = (WINDOWWIDTH - 195, 350)
     DISPLAYSURF.blit(useSurf, useRect)
+
     useSurf = BASICFONT.render('Space : Fast down', True, TEXTCOLOR)
     useRect = useSurf.get_rect()
     useRect.topleft = (WINDOWWIDTH - 195, 375)
     DISPLAYSURF.blit(useSurf, useRect)
+
     useSurf = BASICFONT.render('R : Restart', True, TEXTCOLOR)
     useRect = useSurf.get_rect()
     useRect.topleft = (WINDOWWIDTH - 195, 400)
     DISPLAYSURF.blit(useSurf, useRect)
+
     useSurf = BASICFONT.render('P : Paused', True, TEXTCOLOR)
     useRect = useSurf.get_rect()
     useRect.topleft = (WINDOWWIDTH - 195, 425)
     DISPLAYSURF.blit(useSurf, useRect)
+
     useSurf = BASICFONT.render('ESC : Quit', True, TEXTCOLOR)
     useRect = useSurf.get_rect()
     useRect.topleft = (WINDOWWIDTH - 195, 450)
     DISPLAYSURF.blit(useSurf, useRect)
+
     useSurf = BASICFONT.render('Q : Pause Music / UnPause Music', True, TEXTCOLOR)
     useRect = useSurf.get_rect()
     useRect.topleft = (0, 0)
     DISPLAYSURF.blit(useSurf, useRect)
+
     useSurf = BASICFONT.render('0 : Volume Up', True, TEXTCOLOR)
     useRect = useSurf.get_rect()
     useRect.topleft = (0, 25)
     DISPLAYSURF.blit(useSurf, useRect)
+
     useSurf = BASICFONT.render(' - : Volume Down', True, TEXTCOLOR)
     useRect = useSurf.get_rect()
     useRect.topleft = (0, 50)
