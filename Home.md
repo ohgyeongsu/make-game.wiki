@@ -142,7 +142,7 @@ P를 3번이상 클릭시 특정이벤트 발생(차후설명)
 
 NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 수 있음
 
-   `def drawNextPiece(piece):
+  `def drawNextPiece(piece):
     nextSurf = BASICFONT.render('Next: =========', True, TEXTCOLOR)
     nextRect = nextSurf.get_rect()
     nextRect.topleft = (WINDOWWIDTH - 170, 120)
