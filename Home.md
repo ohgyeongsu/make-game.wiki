@@ -23,6 +23,8 @@
     while checkForKeyPress() == None:
         pygame.display.update()
         FPSCLOCK.tick()`
+
+*d
 ===============================================================
 ![](http://postfiles10.naver.net/MjAxNzA2MTRfMTU3/MDAxNDk3NDE2MjEwMTIw.EmY6agUnSGU_Zp-ZmFC3pNFEFph7RzPLBfwP8Je69KIg.oHAmTCFyRoMiLTHvev46wV2IJG3TZBTK0P5dLbNwrGUg.PNG.dhrudtn7187/noname02.png?type=w3)
 
