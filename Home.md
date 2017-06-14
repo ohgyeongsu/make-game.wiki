@@ -28,7 +28,7 @@
 
 블럭을 손쉽게 쌓기 위해서 시간적인 도움이 되고자 화면에 라인을 표시
 
-  `def drawBoard(board): 
+    `def drawBoard(board): 
     pygame.draw.rect(DISPLAYSURF, BORDERCOLOR, (XMARGIN - 3, TOPMARGIN - 7, (BOARDWIDTH * BOXSIZE) + 8, (BOARDHEIGHT * BOXSIZE) + 8), 5)
     for i in range(0,9):
         pygame.draw.line(DISPLAYSURF, BORDERCOLOR, (153 + BOXSIZE * i, 66), (153 + BOXSIZE * i, 477), 3)
@@ -170,7 +170,7 @@ NEXT인터페이스를 추가해서 다음 블럭이 무엇이 나오는지 알 
 
 위에 기술한 버튼 클릭시의 기능들을 게임화면에 표시 , 게임화면에 현재시간표시
 
-   `def drawStatus(score, level):
+    `def drawStatus(score, level):
     now = datetime.datetime.now()
     nowTime = now.strftime('%H:%M:%S')
 
